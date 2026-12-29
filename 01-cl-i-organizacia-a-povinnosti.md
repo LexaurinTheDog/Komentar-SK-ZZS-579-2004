@@ -370,6 +370,13 @@ Z hľadiska sankcií je dôležité, že § 6 ods. 2 rozdeľuje povinnosti podľ
 
 Príklad: Vozidlo ambulancie sa pri výjazde pokazí. Poskytovateľ musí operačnému stredisku bezodkladne nahlásiť nemožnosť vykonávať zásahy a jej predpokladanú dĺžku [písm. n)] a do 90 minút nasadiť záložné vozidlo [písm. o)].
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/59/2024](https://obcan.justice.sk/content/public/item/06020c25-a17f-4478-bc62-08da1220dd3a) — 26. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-59-2024.md)
+  > „Otázka, či a v ktorom okamihu sú nosidlá po vyložení z vrtuľníka dostatočne pripravené na to, aby sa zdvihli bezpečne, teda bez ohrozenia života alebo zdravia pacienta, je v jej prvotnej fáze otázkou koordinácie (súčinnosti) medzi poskytovateľom, ktorý pacienta vykladá z vrtuľníka, a poskytovateľom, ktorý ho nakladá a následne odváža. Preto sa možno stotožniť so žalovaným, že lekár žalobkyne mal v rámci svojich úloh, ktoré nadväzujú aj na povinnosti žalobkyne podľa cit. § 5 zákona č. 579/2004 Z. z., dohliadnuť na tento proces a usmerniť posádku rýchlej zdravotnej pomoci, či už je proces preloženia pacienta bezpečne ukončený a môžu nosidlá zdvihnúť.“
+  >
+  > „Ako už zdôraznil aj správny súd, tým nie je vyslovené, že žalobkyňa alebo lekár túto situáciu zavinili alebo sú zodpovední za porušenie povinností, ktoré im citované ustanovenia ukladajú.“
+
 ### § 5a — Riadenie zdravotníckeho zásahu na mieste udalosti s hromadným postihnutím osôb
 
 **Znenie predpisu:**
